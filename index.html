@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+    text-decoration: none;
+}
+
+body {
+    background: #071321;
+    color: white;
+}
+
+.container {
+    min-height: 100vh;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url(image\ copy\ 7.png);
+
+    background-size: cover;
+    background-position: center;
+    padding: 30px 5%;
+}
+
+/* NAVBAR */
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo b {
+    font-size: 25px;
+    color: white;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.link a {
+    color: white;
+    font-size: 17px;
+    position: relative;
+}
+
+.link a:not(.btn)::after {
+    content: "";
+    width: 0;
+    height: 2px;
+    background: goldenrod;
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+    transition: 0.4s;
+}
+
+.link a:hover::after {
+    width: 100%;
+}
+
+.link .btn {
+    background: goldenrod;
+    padding: 10px 25px;
+    border-radius: 10px;
+}
+
+/* MAIN */
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 120px;
+}
+
+.main-1 {
+    width: 50%;
+}
+
+.main-1 h1 {
+    font-size: 65px;
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+.main-1 p {
+    font-size: 17px;
+    margin: 25px 0;
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.main-1 a {
+    display: inline-block;
+    background: goldenrod;
+    padding: 13px 30px;
+    border-radius: 10px;
+    color: white;
+    transition: 0.3s;
+}
+
+.main-1 a:hover {
+    background: #d69a00;
+    transform: translateY(-4px);
+}
+
+/* ICONS */
+
+.main-2 {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.main-2 a {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 35px;
+    border-radius: 20px;
+    display: flex;
+    transition: 0.4s;
+}
+
+.main-2 img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.main-2 a:hover {
+    transform: translateY(-15px);
+    background: goldenrod;
+}
+
+/* CARDS */
+
+.action {
+    display: flex;
+    gap: 30px;
+    margin-top: 130px;
+    padding-bottom: 40px;
+}
+
+.card {
+    flex: 1;
+    min-width: 0;
+    min-height: 300px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.card h1 {
+    color: #111;
+    font-size: 23px;
+}
+
+.card i {
+    color: goldenrod;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card button {
+    background: goldenrod;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #b8860b;
+}
+/* ..................section................. */
+section{
+  background-color: gainsboro;
+  height: 100vh;
+  padding: 180px 150px 0;
+}
+section h1{
+  margin-bottom: 40px;
+  font-family: 'Times New Roman', Times, serif;
+  color: #071321;
+  font-size: 50px;
+  font-weight: 500;
+}
+.cards{
+  display: flex;
+  gap: 20px;
+}
+.cards .cardd{
+  background-color: silver;
+  height: 70%;
+  width: 30%;
+  position: relative;
+  border-radius: 20px;
+} 
+.cardd>img{
+  width: 100%;
+  height: 50%;
+  border-radius: 20px 20px 0 0;
+}
+.cardd span{
+  background-color: darkslategray;
+  padding: 20px;
+  position: absolute;
+  border-radius: 50%;
+  top: 55%;
+  right: 30px;
+}
+.c-text{
+  padding: 20px;
+}
+.cardd h4{
+  margin: 20px 0;
+  font-size: 20px;
+  color: black;
+}
+.cardd p{
+  margin: 10px 0;
+  color: black;
+}
+.cardd a{
+  background-color: goldenrod;
+  padding: 10px 30px;
+  border-radius: 10px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  margin-top: 10px;
+  display: inline-block;
+
+}
+/* ...........footer........................ */
+footer{
+    background-color: silver;
+    height: 50vh;
+    margin-top: 120px;
+    padding: 0px 170px;
+    display: flex;
+}
+.foot-1{
+    width: 50%;
+    border: 1px solid black;
+}
+.foot-1 h2, .foot-1 p{
+    margin: 12px 0;
+    color: black;
+}
+.foot-boxs{
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+}
+.foot-box{
+    text-align: center;
+}
+.foot-box img{
+    background-color: cadetblue;
+    padding: 15px;
+    border-radius: 50%;
+    width: 70px;
+}
+.foot-box h4 ,.foot-box p{
+    color: black;
+}
+.foot-2{
+    width: 50%;
+    background-color: #012d5f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.foot-2 h1{
+    font-size: 50px;
+}
+.foot-2 input{
+    font-size: 22px;
+}
+.foot-2 .inp{
+    padding: 5px 5px;
+}
+ 
+  </style>
+</head>
+<body>
+ <div class="container">
+
+        <div class="nav">
+            <div class="logo">
+                <img src="image copy 4.png" alt="Logo">
+                <b>LOGO NAME</b>
+            </div>
+
+            <div class="link">
+                <a href="#">Home</a>
+                <a href="#">Services</a>
+                <a href="#">About</a>
+                <a href="#">Insight</a>
+                <a href="#">Contact</a>
+                <a href="#" class="btn">More</a>
+            </div>
+        </div>
+
+        <div class="main">
+
+            <div class="main-1">
+                <h1>Denov Online Biznes Markazi</h1>
+
+                <p>
+                    Biznesingizni rivojlantiring!
+                    Zamonaviy xizmatlar va yangi imkoniyatlar sizni kutmoqda.
+                </p>
+
+                <a href="#">Batafsil</a>
+            </div>
+
+            <div class="main-2">
+                <a href="#"><img src="image copy 4.png" alt="Icon 1"></a>
+                <a href="#"><img src="image copy 5.png" alt="Icon 2"></a>
+                <a href="#"><img src="image copy 6.png" alt="Icon 3"></a>
+            </div>
+
+        </div>
+
+        <div class="action">
+
+            <div class="card">
+                <h1>Biznes</h1>
+                <br><br>
+                <i class="fa-solid fa-arrow-up-right-dots"></i>
+
+                <p>
+                    Biznesingizni rivojlantirish uchun
+                    zamonaviy imkoniyatlardan foydalaning.
+                </p>
+
+                <button>Discover More</button>
+            </div>
+
+            <div class="card">
+                <h1>Moliyaviy xizmatlar</h1>
+                <br><br>
+                <i class="fa-solid fa-coins"></i>
+
+                <p>
+                    Moliyaviy imkoniyatlar va qulay xizmatlar
+                    orqali maqsadlaringizga erishing.
+                </p>
+
+                <button>Discover More</button>
+            </div>
+
+            <div class="card">
+                <h1>Xavfsizlik</h1>
+                <br><br>
+                <i class="fa-solid fa-shield"></i>
+
+                <p>
+                    Ma'lumotlaringiz va biznesingiz
+                    xavfsizligini ta'minlang.
+                </p>
+
+                <button>Discover More</button>
+            </div>
+
+        </div>
+
+    </div>
+    <section>
+      <h1>bizni markazi</h1>
+      <div class="cards">
+        <div class="cardd">
+          <img src="image copy 10.png" alt="" >
+          <span>
+            <img src="image copy 11.png" alt="" width="50px   ">
+          </span>
+          <div class="c-text">
+            <h4>hisob bo'limi</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Earum alias perferendis perspiciatis aut quibusdam commodi!</p>
+          <a href="">batafsil</a>
+          </div>
+          
+        </div>
+        <div class="cardd">
+          <img src="image copy 9.png" alt="" >
+          <span>
+            <img src="image copy 11.png" alt="" width="50px">
+          </span>
+          <div class="c-text">
+            <h4>hisob bo'limi</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Earum alias perferendis perspiciatis aut quibusdam commodi!</p>
+          <a href="">batafsil</a>
+          </div>
+          
+        </div>
+        <div class="cardd">
+          <img src="image copy 15.png" alt="">
+          <span>g
+            <img src="image copy 11.png" alt="" width="50px">
+          </span>
+          <div class="c-text">
+            <h4>hisob bo'limi</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Earum alias perferendis perspiciatis aut quibusdam commodi!</p>
+          <a href="">batafsil</a>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+    <footer>
+        
+        <div class="foot-1">
+            <h2>biznes ishimiz</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo asperiores accusantium illo commodi dolores praesentium voluptatibus nostrum deserunt ab? Neque, sed similique cupiditate rerum nihil maiores consequatur explicabo quae quia.</p>
+            <div class="foot-boxs">
+                <div class="foot-box">
+                    <img src="image copy 16.png" alt="">
+                    <h4>maxsus xizmatimiz</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisi.</p>
+                </div>
+                 <div class="foot-box">
+                    <img src="image copy 18.png" alt="">
+                    <h4>maxsus xizmatimiz</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisi.</p>
+                </div> <div class="foot-box">
+                    <img src="image copy 19.png" alt="">
+                    <h4>maxsus xizmatimiz</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisi.</p>
+                </div>
+            </div>
+        </div>
+        <div class="foot-2">
+            <h1>bepul kurslar 996761983</h1>
+            <div class="inp">
+                <input type="text" placeholder="ismingiz">
+                  <input type="text" placeholder="telefon">
+            </div>
+             <div class="inp">
+                <input type="text" placeholder="email">
+                  <input type="text" placeholder="habar">
+            </div>
+             <div class="inp">
+                <input type="text" placeholder="uy manzil">
+            </div>
+        </div>
+
+    </footer>
+</body>
+</html>
